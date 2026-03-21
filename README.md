@@ -6,10 +6,10 @@ Public static files for Malaetu apps. This repository hosts files that need to b
 
 ## Available Files
 
-### Multi-Timer
+### Multi-Stopwatch
 | File | Link |
 |---|---|
-| Privacy Policy | [multi-timer/privacy.txt](multi-timer/privacy.txt) |
+| Privacy Policy | [multi-stopwatch/privacy.txt](multi-stopwatch/privacy.txt) |
 
 ---
 
@@ -17,4 +17,4 @@ Public static files for Malaetu apps. This repository hosts files that need to b
 
 Raw URLs for use in App Store Connect and other external services
 
-- **Multi-Timer – Privacy Policy:** `https://raw.githubusercontent.com/TSteiner93/malaetu-public/main/multi-timer/privacy.txt`
+- **Multi-Stopwatch – Privacy Policy:** `https://raw.githubusercontent.com/TSteiner93/malaetu-public/main/multi-stopwatch/privacy.txt`
